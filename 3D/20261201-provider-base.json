@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-01",
+  "status": "静态成年角色，待造型审看",
+  "work": "https://github.com/youling/OpenXiaofeichai/issues/2",
+  "source": {
+    "description": "项目自制的 11 月 16 日整身三视图。中格标作 LEFT 3/4，实际角度未经标定。",
+    "sheet_sha256": "47a65b71a5b14870ab09408217a626511f577edd1d52b760805501dc7a783693",
+    "input_sha256": {
+      "front": "123175289d0054b4aac70531dfb6efc8fa7b4bb89b9399b4287e71d38f1bff68",
+      "left": "2d1b5cf93a8abaa48b1cb5afea71eff2092f921a165cebab3d1c8bebd62b759e",
+      "back": "6ead56e2908bc1a4380fb90365138eff69e964e1e93dfd78ffe3cb57b948eb1f"
+    }
+  },
+  "runs": [
+    {
+      "model": "Tencent Hunyuan3D-2mv",
+      "space": "https://huggingface.co/spaces/tencent/Hunyuan3D-2mv",
+      "api": "/shape_generation",
+      "views": [
+        "front",
+        "back",
+        "left_approx"
+      ],
+      "steps": 30,
+      "seed": 42,
+      "octree": 256,
+      "remove_background": false,
+      "raw_glb_sha256": "eb5e620a81d67728ceb884c3e3e03bc9a143ab5e4fc8e992b14a313ac77435e9"
+    },
+    {
+      "model": "Stability AI Stable Fast 3D",
+      "space": "https://huggingface.co/spaces/stabilityai/stable-fast-3d",
+      "views": [
+        "front"
+      ],
+      "raw_glb_sha256": "b8897491f2f8933174199486e71f88e87d07d365fc0793d16a7ff0bff832d5f0"
+    }
+  ],
+  "geometry": {
+    "vertices": 144525,
+    "triangles": 289046,
+    "connected_components": 1,
+    "watertight": true,
+    "removed_repeated_index_triangles": 256282,
+    "standalone_head_triangles": 168106,
+    "standalone_head_closure_triangles": 41734
+  },
+  "appearance": {
+    "method": "混元官方纹理分支在 PLY 处理阶段报错。成品采用本地 UV 贴图和顶点色。",
+    "blender_reimport": "5.3.0",
+    "render_yaw_deg": [
+      0,
+      75,
+      180
+    ],
+    "head_comparison_yaw_deg": [
+      0,
+      45,
+      90,
+      135,
+      180
+    ],
+    "packed_texture_count": 1,
+    "rig": false
+  },
+  "local_asset_sha256": {
+    "model/whole-body.glb": "d85933d60255ddac6f89bb2d4c1e5ba86e32ea38d3ef18ebb2d26177dde29e83",
+    "model/head.glb": "164b6ab02f6045e8bd26d15fb2798d0f08916e801e82c1722423b4c8a4c2f742",
+    "appearance/adult-color.glb": "b3f3da45c318f0e926769e19dc33139f9b90927ce8ec55f762a697fd1169c134",
+    "appearance/adult-color.blend": "eeb1645fdddf8f7c2a4f760a5dd64a7d39b24100ca630b0974e44a8376acfdb1"
+  },
+  "limitations": [
+    "侧面的比较采用估计机位。",
+    "鼻端偏宽，掌趾偏软，后背卷尾在模型上呈凹环。",
+    "分离头的颈底有人工封面。",
+    "Meshy 和 Tripo 只用于历史图像对照。两个新试件使用了不同的输入视图数。"
+  ]
+}
