@@ -69,5 +69,10 @@
       "OpenCode Go beam-free"
     ],
     "external_inputs": "文字和汇总统计"
+  },
+  "browser_short_timing": {
+    "finding": "实播发现 3 组重建的原底 SVG 对 0 或 10ms 的帧沿用了原始毫秒数，与浏览器显示原动画的节奏不一致。",
+    "fix": "原始时序仍存于逐帧记录，此三组原底 SVG 的展示时序改为与白底版相同。校正前后逐帧路径一致。",
+    "verification": "Edge 158.0.4370.45 无头离线 4 份文件、59 个采样时刻，各时刻唯一可见帧及着色后 RGBA 与独立帧一致。"
   }
 }
