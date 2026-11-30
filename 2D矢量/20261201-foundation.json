@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-01",
+  "scope": "冻结主库内的高清贴纸与逐帧分色 SVG。3D 暂停。",
+  "origin_tiers": {
+    "作者账号发布": {
+      "groups": 251,
+      "frames": 264,
+      "static": 250,
+      "animated": 1
+    },
+    "转载包署名指向作者": {
+      "groups": 752,
+      "frames": 4154,
+      "static": 566,
+      "animated": 186
+    }
+  },
+  "other_source_pending": 1144,
+  "deliverables": {
+    "delivered_groups": 1003,
+    "frames": 4418,
+    "static": 816,
+    "animated": 187,
+    "restored_ink_groups": 1,
+    "source_blank_frames": 2,
+    "playback_normalized_groups": 10
+  },
+  "method": [
+    "沿用逐帧验证过的 1024 像素长边及以上高清原底；通过整组源 ID 和 SHA 追溯。白底衍生单独处理原底记录的近白薄边。",
+    "42 组使用整组帧采样的固定 160 色调色板，在高清画布提取闭合色区与透明度路径。每一帧均以实际 SVG 渲染，与同帧高清原底比对。",
+    "白底动画保存原始帧时长元数据。10 组含极短帧，浏览器展示按时间兼容规则播放。两帧全透明的原始动画帧，在白底版对应纯白。"
+  ],
+  "full_file_check": {
+    "groups": 1003,
+    "frames": 4418,
+    "hashes_checked": true,
+    "standalone_frames_equal_embedded_bodies": true,
+    "all_smil_intervals_match": true,
+    "white_canvas_all_frames": true,
+    "embedded_raster": false
+  },
+  "hd_vector_motion_rebuild": {
+    "groups": 42,
+    "frames": 639,
+    "formula": "每帧在参考或渲染非透明区域内计算预乘 RGB 的平均绝对误差（0–255），再按帧等权平均。",
+    "old_frame_mean_mae": 7.925852269170579,
+    "new_frame_mean_mae": 2.175594835680751,
+    "frames_improved_mae": 636,
+    "old_min_iou": 0.890288,
+    "new_min_iou": 0.998099,
+    "max_new_mae": 3.8539,
+    "full_hd_render_readback": true
+  },
+  "visual_checks": [
+    "抽查 24 组 45 帧的白底图，545 个暗色连通域在相应位置检出。",
+    "疯狂示好在原图、同源高清与白底 SVG 中保留背手、内腕、腹下三处阴影和脚边两笔。",
+    "冠军之路的一个字内短笔画在高清后变浅，按原图位置校回，仅变更 4 个高清像素。"
+  ],
+  "limits": [
+    "闭合色区与逐帧动画能缩放和播放。批处理没有为每幅图拆出可独立绑定的手、身体、眼鼻等部件。",
+    "人工未逐字逐帧签审；有署名的转载包单列，来源待证的组不计为作者作品。",
+    "639 个重建帧中 636 帧的预乘 RGB 平均绝对误差低于旧版，其余 3 帧集中在同一组。"
+  ],
+  "free_review": {
+    "client_attempts": 5,
+    "usable_replies": 2,
+    "verified_zero_cost_results": [
+      "WorkBuddy hy4flash-free",
+      "OpenCode Go beam-free"
+    ],
+    "external_inputs": "文字和汇总统计"
+  }
+}
