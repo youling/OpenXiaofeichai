@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-02",
+ "topic": "二维曲线的局部视觉复核",
+ "result": {
+  "recorded_groups": 1003,
+  "local_static_editions": 723,
+  "technical_and_review_candidates": 130,
+  "individually_visually_checked": 130,
+  "candidate_awaiting_local_detail_review": 0,
+  "candidate_with_transparent_companion": 61,
+  "new_or_revised_candidates": 105,
+  "new_or_revised_visually_checked": 105,
+  "first_81_visual": {
+   "qualified": 25,
+   "hold": 27,
+   "review": 29
+  },
+  "final_status_counts": {
+   "review_candidate": 130,
+   "held": 504,
+   "deferred": 280,
+   "detail_review": 89
+  }
+ },
+ "trials": {
+  "prior_held_static": {
+   "attempted": 501,
+   "candidates_before_independent_visual_review": 148
+  },
+  "native_coloured_backgrounds": {
+   "attempted": 141,
+   "candidates_before_visual_review": 41
+  },
+  "gradient": {
+   "revisited": 164,
+   "vector_gradient_samples": 122,
+   "passing_numerical_checks": 6
+  },
+  "alpha": {
+   "examined_editions": 170,
+   "measure": "原尺寸透明轮廓交并比至少 0.997，检查细小连通区域、外缘漏色，以及白底与深灰底的实际像素表现。母版存在的视觉问题会同时拦下其透明版。"
+  }
+ },
+ "acceptance": {
+  "file_check": "从磁盘重读当前选用的 SVG，在长边 2048 重渲，逐像素比对 PNG、原图签名和长宽比。",
+  "visual_check": "同一坐标对照原图、旧稿和当前渲染，选择脸、手指间隙、字内留白、道具和渐变等局部。每项记录针对具体版本，分辨率、数值阈值和浏览器能打开单独验。",
+  "examples": [
+   "笑脸黑色外唇在第一版仍然锐利，粉色牙龈和四条浅牙缝已消失。按原位置补画后，单独复核了嘴内的形态。",
+   "在站立脸红的样本中，四个粉色笔印跨过黄毛与白毛边界，需同时还原底色的分界与笔印的软边。",
+   "手机腮红与额头采用可编辑椭圆渐变，手机镜头和高光保持独立形状；脸红的软边要在手机外轮廓处中断。",
+   "局部修订不会自动放行整件。茶签绿边恢复后，杯上的文字仍需单独核对。"
+  ]
+ },
+ "verification": {
+  "unique_ids": 1003,
+  "white_checked": 130,
+  "transparent_checked": 61,
+  "entry_points": 3,
+  "zoom": 4,
+  "dark_canvas": true,
+  "browser_page_errors": []
+ },
+ "model_review": {
+  "free_text_requests": 2,
+  "usable_external_reviews": 0,
+  "scope": "免费路线仅收到合成方法题。源图和实际渲染在本机比对。"
+ },
+ "limits": "逐件目审覆盖有选择的真实局部。透明版是同一构图的附加版本。两份独立样张（狗粮节快乐、生日快乐）另计。旧主库仍含 187 个动画，本批工作集中在静图。"
+}
