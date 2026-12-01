@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-02",
+  "scope": "成年角色。双臂分别存在，主动抬臂仅测试角色左臂。正面画面右侧为角色左侧。单位 BU 为 Blender unit。",
+  "geometry": {
+    "tools": [
+      "Blender 5.3 回读 BLEND 和 GLB",
+      "同机位灰模",
+      "投影截面",
+      "网格相交三角面"
+    ],
+    "sampleRateFps": 24,
+    "sampleFramesRelativeToClip": [
+      1,
+      13,
+      25,
+      37,
+      49
+    ],
+    "peakFrameRelativeToClip": 25,
+    "peakAnglesDegrees": {
+      "leftShoulder": 55,
+      "leftElbow": 32
+    },
+    "frontProjectionPeakGapBu": {
+      "baselineElbow": 0.0,
+      "baselineWrist": 0.0,
+      "candidateElbow": 0.203,
+      "candidateWrist": 0.327
+    },
+    "baselineTransitionEdges": {
+      "sampled": 8645,
+      "atLeastTwiceRestLength": 2620,
+      "p95StretchRatio": 4.25
+    },
+    "shoulderIntersections": {
+      "measurement": "相交臂三角面质心到同侧肩关节的距离",
+      "restMaxDistanceBu": {
+        "left": 0.164,
+        "right": 0.162
+      },
+      "leftRaisedPeakMaxDistanceBu": 0.116,
+      "samplingThresholdBu": 0.2,
+      "sampledFramesWithCentroidOverThreshold": 0,
+      "sampledFramesWithArmToArmIntersection": 0
+    },
+    "skinning": {
+      "leftArmVertices": 9093,
+      "rightArmVertices": 9122,
+      "torsoVertices": 127006,
+      "torsoVerticesWithArmBoneWeights": 0,
+      "twoArmEndPoseMaxDeltaBu": 0.0
+    },
+    "priorClipMatchingChannelValueCount": 64,
+    "visibleLimits": [
+      "峰值斜视仍可见左肩嵌根轮廓",
+      "屈肘内侧有轻微折面"
+    ]
+  },
+  "browser": {
+    "environment": {
+      "osFamily": "Windows",
+      "browser": "Chromium 158",
+      "gpuClass": "Intel integrated"
+    },
+    "sameGlbBytesAcrossRenderersVerified": true,
+    "loadedMainViewerWhileOffline": true,
+    "engine": "Three.js r187",
+    "clips": [
+      {
+        "name": "Notice and part lips",
+        "duration": 2,
+        "tracks": 64
+      },
+      {
+        "name": "Arm raise and return",
+        "duration": 2,
+        "tracks": 64
+      }
+    ],
+    "verifiedControls": [
+      "默认抬臂",
+      "切换表情",
+      "暂停",
+      "时间轴",
+      "24 fps 单帧步进",
+      "正面、斜前、侧面",
+      "完整、仅手臂、隐藏手臂"
+    ],
+    "main": {
+      "renderer": "WebGLRenderer",
+      "backend": "WebGL 2 / ANGLE / Direct3D11",
+      "sampleSeconds": 1.0,
+      "full": {
+        "calls": 15,
+        "triangles": 307588
+      },
+      "armsOnly": {
+        "calls": 2,
+        "triangles": 36422
+      },
+      "noArms": {
+        "calls": 13,
+        "triangles": 271166
+      }
+    },
+    "comparison": {
+      "renderer": "WebGPURenderer",
+      "sampleSeconds": [
+        0,
+        1
+      ],
+      "pixelMetric": "后端各自的两帧截图比较。画布内截图像素的亮度差至少为 12，机位按钮不在裁剪范围内。",
+      "backends": [
+        {
+          "requested": "automatic",
+          "actual": "WebGPU",
+          "isFallbackAdapter": false,
+          "drawsPerFrame": [
+            {
+              "calls": 16,
+              "triangles": 307589
+            },
+            {
+              "calls": 16,
+              "triangles": 307589
+            }
+          ],
+          "changedCanvasPixels": 6766
+        },
+        {
+          "requested": "force-webgl",
+          "actual": "WebGL 2",
+          "isFallbackAdapter": null,
+          "drawsPerFrame": [
+            {
+              "calls": 16,
+              "triangles": 307589
+            },
+            {
+              "calls": 16,
+              "triangles": 307589
+            }
+          ],
+          "changedCanvasPixels": 6763
+        }
+      ]
+    },
+    "limits": "单桌面、单人物、固定场景。未测帧率、手机、显存、自动回退、跨后端像素一致性及连续全姿势碰撞。"
+  }
+}
