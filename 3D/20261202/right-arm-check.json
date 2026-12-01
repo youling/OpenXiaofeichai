@@ -1,0 +1,169 @@
+{
+  "asset_sha256": "91013758975be55c8e422d3ec1279a508a8b29ce09802741c0ee92108e3faab3",
+  "parent_sha256": "184a938b32daf63ed0c020c6397ed75697cd023371cb53ada937ef320f87b127",
+  "clip": "Right arm raise and return",
+  "engine": "Blender 5.3.0 / Debian 13",
+  "fps": 24,
+  "duration_s": 2,
+  "blender_scene_frames": [
+    121,
+    133,
+    145,
+    157,
+    169
+  ],
+  "glb_relative_frames": [
+    1,
+    13,
+    25,
+    37,
+    49
+  ],
+  "measurement": "正交前视，角色右方为 -X。间隙取距肘、腕关节高度 +0.000071 BU 的截面。肩根指标为相交的手臂三角面质心到同侧肩关节的最大距离。",
+  "samples": [
+    {
+      "frame": 1,
+      "angles_deg": {
+        "Arm": 0.0,
+        "Forearm": 0.0
+      },
+      "projected_gaps_BU": {
+        "elbow": 0.05130726099014282,
+        "wrist": 0.03584259748458862
+      },
+      "right_shoulder_farthest_intersection_centroid_BU": 0.16209653263636056,
+      "right_arm_intersections_outside_0_20_BU": 0,
+      "arms_overlap_pairs": 0,
+      "mesh_max_displacement_BU": {
+        "Adult | Hunyuan body": 0.0,
+        "Arm and paw.L": 0.0,
+        "Arm and paw.R": 0.0
+      }
+    },
+    {
+      "frame": 13,
+      "angles_deg": {
+        "Arm": 28.000000209988553,
+        "Forearm": 11.999977282041973
+      },
+      "projected_gaps_BU": {
+        "elbow": 0.16796648502349854,
+        "wrist": 0.23830795288085938
+      },
+      "right_shoulder_farthest_intersection_centroid_BU": 0.1342920493581231,
+      "right_arm_intersections_outside_0_20_BU": 0,
+      "arms_overlap_pairs": 0,
+      "mesh_max_displacement_BU": {
+        "Adult | Hunyuan body": 0.0,
+        "Arm and paw.L": 0.0,
+        "Arm and paw.R": 0.3226345181465149
+      }
+    },
+    {
+      "frame": 25,
+      "angles_deg": {
+        "Arm": 55.00001974435222,
+        "Forearm": 31.999979261548756
+      },
+      "projected_gaps_BU": {
+        "elbow": 0.20572960376739502,
+        "wrist": 0.32640549540519714
+      },
+      "right_shoulder_farthest_intersection_centroid_BU": 0.1161353054366935,
+      "right_arm_intersections_outside_0_20_BU": 0,
+      "arms_overlap_pairs": 0,
+      "mesh_max_displacement_BU": {
+        "Adult | Hunyuan body": 0.0,
+        "Arm and paw.L": 0.0,
+        "Arm and paw.R": 0.6198244094848633
+      }
+    },
+    {
+      "frame": 37,
+      "angles_deg": {
+        "Arm": 28.000000209988553,
+        "Forearm": 11.999977282041973
+      },
+      "projected_gaps_BU": {
+        "elbow": 0.16796648502349854,
+        "wrist": 0.23830795288085938
+      },
+      "right_shoulder_farthest_intersection_centroid_BU": 0.1342920493581231,
+      "right_arm_intersections_outside_0_20_BU": 0,
+      "arms_overlap_pairs": 0,
+      "mesh_max_displacement_BU": {
+        "Adult | Hunyuan body": 0.0,
+        "Arm and paw.L": 0.0,
+        "Arm and paw.R": 0.3226345181465149
+      }
+    },
+    {
+      "frame": 49,
+      "angles_deg": {
+        "Arm": 0.0,
+        "Forearm": 0.0
+      },
+      "projected_gaps_BU": {
+        "elbow": 0.05130726099014282,
+        "wrist": 0.03584259748458862
+      },
+      "right_shoulder_farthest_intersection_centroid_BU": 0.16209653263636056,
+      "right_arm_intersections_outside_0_20_BU": 0,
+      "arms_overlap_pairs": 0,
+      "mesh_max_displacement_BU": {
+        "Adult | Hunyuan body": 0.0,
+        "Arm and paw.L": 0.0,
+        "Arm and paw.R": 0.0
+      }
+    }
+  ],
+  "old_clip_channel_comparison": {
+    "Notice and part lips": {
+      "missing": [],
+      "extra": [],
+      "compared": 64,
+      "max_absolute_time_difference_s": 0.0,
+      "max_value_difference": 0.0,
+      "mismatches": []
+    },
+    "Arm raise and return": {
+      "missing": [],
+      "extra": [],
+      "compared": 64,
+      "max_absolute_time_difference_s": 0.0,
+      "max_value_difference": 0.0,
+      "mismatches": []
+    }
+  },
+  "old_clip_mesh_max_error_BU": 0.0,
+  "render": {
+    "backend": "Cycles CPU",
+    "frames": [
+      1,
+      13,
+      25,
+      37,
+      49
+    ],
+    "resolution": 600,
+    "views": [
+      "front",
+      "right shoulder -35 degrees"
+    ]
+  },
+  "viewer": {
+    "engine": "Three.js r187",
+    "backend": "WebGL 2",
+    "offline": true,
+    "moving_bones_at_peak": [
+      "ArmR",
+      "ForearmR"
+    ],
+    "old_left_and_face_played": true
+  },
+  "visual_observations": [
+    "峰值斜视下，肩根有圆弧形接缝。",
+    "肘内侧转折偏硬。"
+  ],
+  "coverage": "右臂单独抬起，几何采样五帧。双臂同时抬起、连续碰撞及肩部造型修整留待后续。"
+}
