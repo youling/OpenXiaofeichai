@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-02",
+  "scope": "成年腕掌独立基线。固定支架手位空手开合和夹柄为两个独立动作。",
+  "units": "Blender scene units (BU)",
+  "actor_sha256": "3434e9a78dacb60c5d4776c3e7a616658e27a4beab3947969a85f4c646c02786",
+  "parent_sha256": "f01feff291d72f642dcced54c0b08bd87783f1a3901425faf0578ff40db654a2",
+  "prop_sha256": "fd04e056ccb04583dc5c057c4007291903db020d1e19eb036b9723a912d5d81b",
+  "rebuild": {
+    "station": "Debian 13 / Blender 5.3 / CPU",
+    "browser": "Three.js r187 / WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "standalone_viewer_offline": true
+  },
+  "playback": {
+    "Notice and part lips": {
+      "frames_checked": 49,
+      "mesh_frames_checked": 5,
+      "max_differences": {
+        "reference_bone_matrix": 0.0,
+        "reference_morph": 0.0,
+        "source_joint_head_BU": 6.467631692430587e-07,
+        "source_morph": 0.0,
+        "source_surface_BU": 2.0723246052511968e-05
+      }
+    },
+    "Arm raise and return": {
+      "frames_checked": 49,
+      "mesh_frames_checked": 5,
+      "max_differences": {
+        "reference_bone_matrix": 0.0,
+        "reference_morph": 0.0,
+        "source_joint_head_BU": 6.467631692430587e-07,
+        "source_morph": 0.0,
+        "source_surface_BU": 1.1325391824357212e-05
+      }
+    },
+    "Right arm raise and return": {
+      "frames_checked": 49,
+      "mesh_frames_checked": 5,
+      "max_differences": {
+        "reference_bone_matrix": 0.0,
+        "reference_morph": 0.0,
+        "source_joint_head_BU": 6.467631692430587e-07,
+        "source_morph": 0.0,
+        "source_surface_BU": 1.1409308172005694e-05
+      }
+    },
+    "Right paw curl and release": {
+      "frames_checked": 49,
+      "mesh_frames_checked": 5,
+      "max_differences": {
+        "reference_bone_matrix": 0.0,
+        "reference_morph": 0.0,
+        "source_joint_head_BU": 6.467631692430587e-07,
+        "source_morph": 0.0,
+        "source_surface_BU": 1.1409308172005694e-05
+      },
+      "grip": {
+        "weights_at_0_12_24_36_48": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "halfway_inward": 0.5,
+        "halfway_outward": 0.5000001192092896,
+        "right_moving_vertices_over_1mm": 5657,
+        "right_max_delta_BU": 0.09343943744897842,
+        "other_mesh_max_delta_during_grip_BU": 0.0,
+        "raised_open_return_BU": 0.0,
+        "full_loop_delta_BU": 0.0
+      }
+    },
+    "Right paw hold and release microphone": {
+      "frames_checked": 49,
+      "mesh_frames_checked": 5,
+      "max_differences": {
+        "reference_bone_matrix": 0.0,
+        "reference_morph": 0.0,
+        "source_joint_head_BU": 6.467631692430587e-07,
+        "source_morph": 0.0,
+        "source_surface_BU": 1.7502276023151353e-05
+      },
+      "grip": {
+        "weights_at_0_12_24_36_48": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "halfway_inward": 0.5,
+        "halfway_outward": 0.5000001192092896,
+        "right_moving_vertices_over_1mm": 6118,
+        "right_max_delta_BU": 0.12519510090351105,
+        "other_mesh_max_delta_during_grip_BU": 0.0,
+        "raised_open_return_BU": 0.0,
+        "full_loop_delta_BU": 0.0
+      }
+    }
+  },
+  "animation_channels": {
+    "Notice and part lips": {
+      "previous_channels_exact": 64,
+      "explicit_neutral_paw_channels": 2
+    },
+    "Arm raise and return": {
+      "previous_channels_exact": 64,
+      "explicit_neutral_paw_channels": 2
+    },
+    "Right arm raise and return": {
+      "previous_channels_exact": 64,
+      "explicit_neutral_paw_channels": 2
+    },
+    "Right paw hold and release microphone": {
+      "channels": 66,
+      "seconds": 2
+    },
+    "Right paw curl and release": {
+      "channels": 66,
+      "seconds": 2
+    }
+  },
+  "contact": {
+    "frames": 49,
+    "grip_center": {
+      "thumb": {
+        "axial_BU": -0.018008947606176353,
+        "straight_segment_end_margin_BU": 0.06999105239382364,
+        "normal_world": [
+          -0.6281532645225525,
+          0.7680838704109192,
+          -0.12438113987445831
+        ],
+        "radial_gap_BU": 0.000119229572048761,
+        "triangle": 37079,
+        "point_world": [
+          -0.7681268513085578,
+          -0.22262753463318366,
+          1.0935960463843593
+        ],
+        "radial_direction": [
+          0.6335694623996472,
+          -0.7648834206234723,
+          0.11637477892549858
+        ],
+        "normal_toward_handle": 0.9999481718891483
+      },
+      "fingers": {
+        "axial_BU": 0.0007112823103322258,
+        "straight_segment_end_margin_BU": 0.05728871768966778,
+        "normal_world": [
+          0.25705650448799133,
+          -0.7672410607337952,
+          -0.5875909328460693
+        ],
+        "radial_gap_BU": 0.00011132721674493931,
+        "triangle": 44049,
+        "point_world": [
+          -0.8009334111083642,
+          -0.20321614410141814,
+          1.1095943322696222
+        ],
+        "radial_direction": [
+          -0.29722408876598444,
+          0.7341469807621199,
+          0.6104801812467737
+        ],
+        "normal_toward_handle": 0.9983837127450838
+      },
+      "entire_paw": {
+        "axial_BU": 0.0007112823103322258,
+        "straight_segment_end_margin_BU": 0.05728871768966778,
+        "normal_world": [
+          0.25705650448799133,
+          -0.7672410607337952,
+          -0.5875909328460693
+        ],
+        "radial_gap_BU": 0.00011132721674493931,
+        "triangle": 44049,
+        "point_world": [
+          -0.8009334111083642,
+          -0.20321614410141814,
+          1.1095943322696222
+        ],
+        "radial_direction": [
+          -0.29722408876598444,
+          0.7341469807621199,
+          0.6104801812467737
+        ],
+        "normal_toward_handle": 0.9983837127450838
+      },
+      "angle_degrees": 132.75029012655486,
+      "surface_normal_angle_degrees": 132.66348265779766,
+      "t": 1.0
+    },
+    "checks": {
+      "two_pad_contact": true,
+      "opposed_angle": true,
+      "opposed_mesh_normals": true,
+      "interior_sidewall": true,
+      "inward_facing_normals": true,
+      "opens_at_both_ends": true,
+      "no_shaft_penetration": true,
+      "basket_points_up": true,
+      "no_prop_triangles_cross": true
+    },
+    "intersecting_triangle_events": 0,
+    "opened_entire_paw_gap_BU": 0.007380450332659751,
+    "shaft_radius_BU": 0.02,
+    "complete_prop_clearance_bounds_BU": {
+      "0.5": {
+        "body_including_head": [
+          0.21602006514978409,
+          0.26978622863578794
+        ],
+        "facial_features": [
+          0.5212925921888352,
+          0.6090825993804931
+        ]
+      },
+      "1.0": {
+        "body_including_head": [
+          0.21602006514978409,
+          0.26978622863578794
+        ],
+        "facial_features": [
+          0.5212925921888352,
+          0.6090825993804931
+        ]
+      },
+      "1.5": {
+        "body_including_head": [
+          0.21602006514978409,
+          0.26978622863578794
+        ],
+        "facial_features": [
+          0.5212925921888352,
+          0.6090825993804931
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "腕掌计量以表面和相交测试为准，未建立重力、摩擦或握力仿真。",
+    "角色正侧与指个数缺少明确定标的原作参考。"
+  ]
+}
