@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-02",
+  "parent_sha256": "91013758975be55c8e422d3ec1279a508a8b29ce09802741c0ee92108e3faab3",
+  "candidate_sha256": "f01feff291d72f642dcced54c0b08bd87783f1a3901425faf0578ff40db654a2",
+  "runtime": {
+    "construction_and_checks": "Blender 5.3.0 Linux",
+    "clay": "Cycles CPU; 7 fixed views per asset",
+    "viewer": "Three.js r187, WebGL 2, Windows Intel UHD 770"
+  },
+  "resting_shoulder_upper_edge": {
+    "old": {
+      "L": {
+        "valid_columns": 45,
+        "total_columns": 45,
+        "step_z_BU": 0.002,
+        "adjacent_face_angle_deg": {
+          "p50": 76.05858291008339,
+          "p90": 86.61658616194457
+        },
+        "adjacent_visible_depth_step_BU": {
+          "p50": 0.008992671966552734,
+          "p90": 0.021608304977416993
+        }
+      },
+      "R": {
+        "valid_columns": 45,
+        "total_columns": 45,
+        "step_z_BU": 0.002,
+        "adjacent_face_angle_deg": {
+          "p50": 74.40495275320447,
+          "p90": 83.82239453278694
+        },
+        "adjacent_visible_depth_step_BU": {
+          "p50": 0.008769392967224121,
+          "p90": 0.021620678901672366
+        }
+      }
+    },
+    "new": {
+      "L": {
+        "valid_columns": 45,
+        "total_columns": 45,
+        "step_z_BU": 0.002,
+        "adjacent_face_angle_deg": {
+          "p50": 70.03341993691323,
+          "p90": 104.67903618105588
+        },
+        "adjacent_visible_depth_step_BU": {
+          "p50": 0.0007250308990478516,
+          "p90": 0.0012089490890502931
+        }
+      },
+      "R": {
+        "valid_columns": 45,
+        "total_columns": 45,
+        "step_z_BU": 0.002,
+        "adjacent_face_angle_deg": {
+          "p50": 70.59672618373735,
+          "p90": 108.01655113226066
+        },
+        "adjacent_visible_depth_step_BU": {
+          "p50": 0.0008542537689208984,
+          "p90": 0.0013706684112548828
+        }
+      }
+    }
+  },
+  "single_arm_tests": {
+    "L": {
+      "valid_frame_samples": [
+        "1",
+        "13",
+        "25",
+        "37",
+        "49"
+      ],
+      "peak_projected_gaps_BU": {
+        "elbow": [
+          0.24628010392189026,
+          0.20490849018096924,
+          0.16291207075119019
+        ],
+        "wrist": [
+          0.37328749895095825,
+          0.35054704546928406,
+          0.3170347809791565
+        ]
+      },
+      "seam_pair_count": 200,
+      "max_seam_pair_separation_BU": 0.0,
+      "max_abdomen_displacement_BU": 0.0,
+      "max_other_distal_arm_displacement_BU": 0.0,
+      "return_arm_displacement_BU": 0.0
+    },
+    "R": {
+      "valid_frame_samples": [
+        "1",
+        "13",
+        "25",
+        "37",
+        "49"
+      ],
+      "peak_projected_gaps_BU": {
+        "elbow": [
+          0.2458261251449585,
+          0.20448148250579834,
+          0.1625118851661682
+        ],
+        "wrist": [
+          0.37321966886520386,
+          0.3498552143573761,
+          0.3164573609828949
+        ]
+      },
+      "seam_pair_count": 202,
+      "max_seam_pair_separation_BU": 0.0,
+      "max_abdomen_displacement_BU": 0.0,
+      "max_other_distal_arm_displacement_BU": 0.0,
+      "return_arm_displacement_BU": 0.0
+    }
+  },
+  "clip_payload": {
+    "Notice and part lips": {
+      "channels": 64,
+      "time_s": [
+        0.0,
+        2.0
+      ],
+      "same_animation_payload": true
+    },
+    "Arm raise and return": {
+      "channels": 64,
+      "time_s": [
+        0.0,
+        2.0
+      ],
+      "same_animation_payload": true
+    },
+    "Right arm raise and return": {
+      "channels": 64,
+      "time_s": [
+        0.0,
+        2.0
+      ],
+      "same_animation_payload": true
+    }
+  },
+  "glb_playback": {
+    "Notice and part lips": {
+      "samples": 49,
+      "old_to_new_max_bone_matrix_difference": 0.0,
+      "old_to_new_max_morph_weight_difference": 0.0
+    },
+    "Arm raise and return": {
+      "samples": 49,
+      "old_to_new_max_bone_matrix_difference": 0.0,
+      "old_to_new_max_morph_weight_difference": 0.0
+    },
+    "Right arm raise and return": {
+      "samples": 49,
+      "old_to_new_max_bone_matrix_difference": 0.0,
+      "old_to_new_max_morph_weight_difference": 0.0
+    }
+  },
+  "paired_image_scan_passed": true,
+  "same_camera_and_frame_browser_switch_verified": true,
+  "limits": "肩上缘深度更连续，有些三角面的夹角仍偏大。双臂同时举起、拿道具、独立指骨与连续全帧碰撞尚未验收。"
+}
