@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-02",
+  "stage": "adult character candidate, small movement tested",
+  "asset_sha256": {
+    "adult-actor.blend": "3c5a36e51ecd3c939d6729e4070e8ad48edb085e9b812ff65be31835af4876d3",
+    "adult-actor.glb": "100b41504144f5f05d3e0c2ae7b66205b9ff9e03488089745b912c5a20f23d7a"
+  },
+  "base_geometry": "Hunyuan3D-2mv, project 2026-12-01",
+  "expression_source_svg_sha256": "0264b3ec43186f6ef176b991eeca27d83d168b49d554e5fa3e69e2be29058e23",
+  "mesh_count": 12,
+  "triangles": 306204,
+  "skin_count": 1,
+  "asset_embedded_images": 1,
+  "external_dependencies": [],
+  "blender_version": "5.3.0",
+  "body_joints": 18,
+  "blend_frames": [
+    1,
+    13,
+    25,
+    37,
+    49
+  ],
+  "body_peak_max_BU": 0.15451720356941223,
+  "body_loop_max_BU": 0.0,
+  "runtime": "Three.js r180",
+  "clip": {
+    "clip": "Notice and part lips",
+    "seconds": 2.0416667461395264,
+    "tracks": 64,
+    "samples": 61,
+    "jointChangingIntervals": 51,
+    "thresholds": {
+      "eye": 0.001,
+      "mouth": 0.001,
+      "boneDeg": 0.1
+    }
+  },
+  "views": {
+    "neutral": [
+      0,
+      45,
+      90,
+      180
+    ],
+    "shading": [
+      "color",
+      "clay"
+    ],
+    "side_has_independent_ground_truth": false,
+    "fit": {
+      "reference": "11/16 model-design input (fitted views)",
+      "method": "alpha >= 128; normalized to height 600, centered separately; orthographic generated views",
+      "iou": {
+        "before-0": 0.95938,
+        "neutral-0": 0.95939,
+        "before-180": 0.9524,
+        "neutral-180": 0.9524
+      },
+      "independent_side_reference": false
+    },
+    "animation_frames_rendered": 25
+  },
+  "nose": {
+    "approved_20261116": {
+      "pixels_nose_wh": [
+        40,
+        32
+      ],
+      "eye_widths": [
+        57,
+        57
+      ],
+      "nose_to_eye_width": 0.7017543859649122,
+      "nose_height_to_width": 0.8,
+      "method": "640 frontal crop, max RGB <64. Central dark nose width per row 182–213, stopping where thin stem joins mouth."
+    },
+    "expression_oct06": {
+      "pixels_nose_wh": [
+        95,
+        86
+      ],
+      "eye_widths": [
+        159,
+        163
+      ],
+      "nose_to_eye_width": 0.5900621118012422,
+      "nose_height_to_width": 0.9052631578947369,
+      "method": "900px author image, max RGB <64, separate connected nose and eye-frame ink components."
+    },
+    "neutral_geometry_frozen": {
+      "width": 0.19877862930297852,
+      "height": 0.1276761293411255,
+      "aspect": 0.6423031091690063,
+      "nose_to_eye_width": 1.0449504763503505
+    },
+    "neutral_geometry_candidate": {
+      "width": 0.1264149248600006,
+      "height": 0.09804368019104004,
+      "aspect": 0.7755704522132874,
+      "nose_to_eye_width": 0.6645449584467582
+    },
+    "method": "Dark corner multipliers (max linear RGB <.22), restricted to original muzzle, vertex extent and front orthographic width on same model."
+  },
+  "ear_median_front_recess_percent_of_height": {
+    "baseline": [
+      0.27,
+      0.28
+    ],
+    "candidate": [
+      0.98,
+      0.96
+    ]
+  },
+  "rear_projection_over_fitted_trunk_percent_of_height": {
+    "band": [
+      20,
+      27.5
+    ],
+    "baseline": 3.18,
+    "candidate": 9.46
+  },
+  "limits": [
+    "no independent calibrated profile reference",
+    "raised tail tip and fingers need refinement",
+    "large shoulder poses and asset LOD not validated"
+  ]
+}
