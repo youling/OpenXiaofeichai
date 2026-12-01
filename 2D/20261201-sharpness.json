@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-01",
+  "scope": "旧图库清晰度更正、指定静图曲线重绘和白底平涂批次试验。批次状态区分技术可用、自动筛查与视觉验收。",
+  "example": {
+    "name": "狗粮节快乐",
+    "original_pixels": [
+      350,
+      350
+    ],
+    "archived_png_pixels": [
+      1024,
+      1024
+    ],
+    "source_check": "重新取得作者微博大图，和保存的源图解码后 RGB 完全相同。",
+    "old_png_method": "先插值放大，限制亮度校正幅度。",
+    "old_svg_method": "在实际 350 × 350 网格上将量化色区转成路径。低分辨率原稿已有的过渡色随之被描入。",
+    "revision": "粉底、角色、蓝泪、粮袋、拉丁字母与手写汉字等按部位重绘。13 层、102 个路径；PNG 从 SVG 直接渲染至 2048 × 2048。"
+  },
+  "validation_gap": "上一轮核对了文件、颜色、墨迹和时序，未把实际输出上的边缘宽度与普通放大对照。图库已改标为技术基线。",
+  "example_validation": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "normal_resize": "Lanczos",
+    "reference_edges": 151,
+    "old_png_over_normal_median_width": 1.038,
+    "old_svg_over_normal_median_width": 1.452,
+    "common_edges_old_and_new_svg": 120,
+    "new_over_old_svg_median_width": 0.303,
+    "new_svg_edges_paired": 135,
+    "new_svg_edges_shifted_over_1px": 35,
+    "new_svg_displacement_p90_pixels": 1.656,
+    "interpretation": "变窄与几何位移要同时检查。线条重绘会引入近似，原稿中不可辨的细节仍未知。"
+  },
+  "library_first_frame": {
+    "groups": 1003,
+    "errors": 0,
+    "png": {
+      "counts": {
+        "within_width_screen": 996,
+        "no_source_edges_or_error": 1,
+        "wider_edges": 6
+      },
+      "median_group_width_ratio": 1.008,
+      "wider_with_more_than_half_edges": 6
+    },
+    "svg": {
+      "counts": {
+        "too_few_or_unmatched": 61,
+        "wider_edges": 167,
+        "within_width_screen": 774,
+        "no_source_edges_or_error": 1
+      },
+      "median_group_width_ratio": 1.046,
+      "wider_with_more_than_half_edges": 166
+    },
+    "threshold": "相同画布与部位的 10–90% 边宽中位比至少 1.20，且绝对加宽中位至少 0.75 px。至少 10 个配对，覆盖至少 65%。未触发仅表示该单项阈值未报警。",
+    "scope": "每组首帧。动画另有分层抽样。"
+  },
+  "flat_static_trial": {
+    "attempted": 582,
+    "review_candidates": 81,
+    "held": 501,
+    "outside_flat_static_trial": 421,
+    "review_by_source": {
+      "author": 54,
+      "credited": 27
+    },
+    "checks": [
+      "同位置边宽与位移",
+      "小墨点、字孔与暗色部件",
+      "主要色块和局部颜色偏差",
+      "原有渐变是否被硬分色",
+      "SVG 重新渲染与导出 PNG 比对"
+    ],
+    "verified_rerenders": 582,
+    "file_errors": 0,
+    "scope": "所有候选为白底。已查缩略图与部分细节，逐张放大目审仍待完成。"
+  },
+  "motion_sample": {
+    "title": "生日快乐",
+    "frames": 4,
+    "durations_ms": [
+      60,
+      60,
+      60,
+      60
+    ],
+    "loop": "无限",
+    "output": [
+      "animated SVG",
+      "2048 APNG"
+    ],
+    "checks": "回读 APNG 帧与时长，在浏览器验证含循环边界的五个时刻。"
+  }
+}

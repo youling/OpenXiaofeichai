@@ -1,6 +1,7 @@
 {
   "date": "2026-12-01",
-  "scope": "冻结主库内的高清贴纸与逐帧分色 SVG。3D 暂停。",
+  "scope": "记录 1003 组放大贴纸与逐帧分色 SVG 的文件覆盖和时序检查。高清细节尚需逐件验收。3D 暂停。",
+  "sharpness_review": "../2D/20261201-sharpness.json",
   "origin_tiers": {
     "作者账号发布": {
       "groups": 251,
